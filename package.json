@@ -1,0 +1,27 @@
+{
+  "name": "automation-exercise-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright UI and API test automation scaffold for Automation Exercise.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "test:coverage": "nyc --reporter=lcov --reporter=text-summary playwright test",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "allure:generate": "allure generate ./allure-results --clean",
+    "allure:open": "allure open ./allure-report",
+    "allure:clean": "rimraf allure-results allure-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "allure-playwright": "^3.16.0",
+    "nyc": "^18.0.0",
+    "rimraf": "^6.1.4",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2",
+    "zod": "^4.6.7"
+  }
+}
