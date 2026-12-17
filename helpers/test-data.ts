@@ -27,7 +27,7 @@ export const testUsers = {
 // Her çağrıda benzersiz e-posta üretir; böylece testler birbirinin hesabıyla çakışmaz.
 export const buildNewAccount = () => ({
   name: 'Test User',
-  email: `api-test-${randomUUID()}@example.com`,
+  email: `test-${randomUUID()}@example.com`,
   password: 'Test1234!',
   title: 'Mr',
   birth_date: '10',

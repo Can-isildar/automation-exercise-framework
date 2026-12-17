@@ -10,9 +10,8 @@ export interface ApiResult {
 }
 
 export abstract class BaseApi {
-  protected readonly request: APIRequestContext;
-
-  constructor(request: APIRequestContext) {
+  
+  constructor(protected readonly request: APIRequestContext) {
     this.request = request;
   }
 

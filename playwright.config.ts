@@ -23,6 +23,7 @@ export default defineConfig({
   ],
 
   use: {
+    testIdAttribute: 'data-qa',
     headless: true,
     baseURL: uiBaseUrl,
     viewport: { width: 1280, height: 720 },

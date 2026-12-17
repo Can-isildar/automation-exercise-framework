@@ -75,7 +75,7 @@ test.describe('Account API', () => {
     expect(messageResponseSchema.parse(body)).toEqual({
       responseCode: 200,
       message: 'User updated!'
-    });
+    }); 
 
     // API hiçbir şey değişmese de "User updated!" diyor; değişikliği kayıttan doğrula.
     const detail = await accountApi.getDetailByEmail(registeredAccount.email);
